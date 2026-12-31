@@ -1,0 +1,17 @@
+{
+  "name": "OneMoreFloor Studio Playlist",
+  "tracks": [
+    {
+      "title": "OMF Test Percussion",
+      "url": "https://cdn.jsdelivr.net/gh/pepper06vale-cpu/test-audio@main/ssstik.io_1798627020088.mp3"
+    },
+    {
+      "title": "OMF 8D Headphone Orbit",
+      "url": "https://cdn.jsdelivr.net/gh/pepper06vale-cpu/test-audio@main/omf_8d_headphone_orbit.wav"
+    },
+    {
+      "title": "OMF 3D Room Mono Test",
+      "url": "https://cdn.jsdelivr.net/gh/pepper06vale-cpu/test-audio@main/omf_3d_room_mono_test.wav"
+    }
+  ]
+}
